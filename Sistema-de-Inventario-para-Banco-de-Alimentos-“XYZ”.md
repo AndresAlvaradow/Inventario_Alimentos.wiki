@@ -1,4 +1,4 @@
 # Integrantes 
-### * Andres Alvarado 
-### * Jordy Celi
-### * Eduardo Riera
+* Andres Alvarado 
+* Jordy Celi
+* Eduardo Riera
